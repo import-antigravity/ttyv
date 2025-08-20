@@ -3,5 +3,6 @@ name = "ttyv"
 version = "0.1.1"
 edition = "2024"
 description = "Video protocol for TTY emulators"
+license = "MIT"
 
 [dependencies]
